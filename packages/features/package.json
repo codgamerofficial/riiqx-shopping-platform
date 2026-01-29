@@ -1,0 +1,20 @@
+{
+    "name": "@riiqx/features",
+    "version": "0.0.0",
+    "main": "./src/index.ts",
+    "types": "./src/index.ts",
+    "license": "MIT",
+    "scripts": {
+        "lint": "eslint .",
+        "type-check": "tsc --noEmit"
+    },
+    "devDependencies": {
+        "typescript": "^5.7.3"
+    },
+    "dependencies": {
+        "@shopify/storefront-api-client": "^1.0.9",
+        "@supabase/supabase-js": "^2.93.2",
+        "graphql": "^16.12.0",
+        "zustand": "^5.0.10"
+    }
+}

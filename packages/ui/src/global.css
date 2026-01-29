@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #050505;
+  --color-surface: #111111;
+  --color-primary: #FFFFFF;
+  --color-secondary: #888888;
+  --color-accent: #FF2E2E;
+  --color-chrome: #E5E5E5;
+  --color-gold: #D4AF37;
+  --color-border: #222222;
+
+  --font-display: "Inter Tight", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}

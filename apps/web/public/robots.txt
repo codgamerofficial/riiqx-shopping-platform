@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riiqx.com/sitemap.xml

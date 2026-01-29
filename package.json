@@ -1,0 +1,21 @@
+{
+    "name": "riiqx-monorepo",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "build": "turbo run build",
+        "dev": "turbo run dev",
+        "lint": "turbo run lint",
+        "clean": "turbo run clean",
+        "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    },
+    "devDependencies": {
+        "turbo": "^2.3.3",
+        "prettier": "^3.4.2",
+        "typescript": "^5.7.3"
+    },
+    "packageManager": "pnpm@9.15.4",
+    "engines": {
+        "node": ">=18"
+    }
+}

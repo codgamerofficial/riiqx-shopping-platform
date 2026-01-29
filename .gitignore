@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Next.js
+.next/
+out/
+
+# Expo / React Native
+.expo/
+*.jks
+*.keystore
+*.pem
+
+# Environment variables
+.env
+.env*.local
+
+# Turbo
+.turbo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Eraser
+.eraser/
